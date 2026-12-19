@@ -1,0 +1,9 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.local
+handover.md
+.DS_Store
